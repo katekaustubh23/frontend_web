@@ -1,6 +1,9 @@
-# Admin Panel - React Bootstrap Application
+# Admin Panel - Secure React Admin Dashboard (JWT + Cookies)
 
-A comprehensive admin panel built with React, Redux Toolkit, React Bootstrap, and React Hook Form. This application features JWT authentication, user management, dashboard analytics, and a public-facing enrollment page.
+A modern and secure admin panel built using **React**, **Redux Toolkit**, **React Bootstrap**, and **React Hook Form**.  
+This application implements **JWT-based authentication with Cookie support** for improved security, along with **role-based protected routes**, **user management (user list + add/update features)**, and a responsive **dashboard** UI.
+
+It also includes fully reusable React components, clean state management, form validation, and scalable frontend architecture for real-world admin applications.
 
 ## Features
 
