@@ -1,0 +1,175 @@
+/* Add User Page Styles */
+.add-user-container {
+  padding: 2rem;
+  background: #f8f9fa;
+  min-height: calc(100vh - 70px);
+}
+
+.add-user-header {
+  margin-bottom: 2rem;
+}
+
+.add-user-header h2 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.add-user-header p {
+  color: #6c757d;
+  margin-bottom: 0;
+}
+
+.add-user-form-card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-user-form-card h5 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.add-user-info-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  padding: 1.5rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.add-user-info-card h5 {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.add-user-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.add-user-info-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.add-user-info-list li:last-child {
+  border-bottom: none;
+}
+
+.add-user-stats-card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+}
+
+.add-user-stats-card h5 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.add-user-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.add-user-stat-row:last-child {
+  border-bottom: none;
+}
+
+.add-user-stat-label {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.add-user-stat-value {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.add-user-form-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #667eea;
+}
+
+.add-user-form-section h6 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.add-user-form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e9ecef;
+}
+
+.add-user-form-actions .btn {
+  min-width: 120px;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.form-label.required::after {
+  content: ' *';
+  color: #dc3545;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Mobile Responsive */
+@media (max-width: 767.98px) {
+  .add-user-container {
+    padding: 1rem;
+  }
+
+  .add-user-form-card {
+    padding: 1.5rem;
+  }
+
+  .add-user-form-actions {
+    flex-direction: column;
+  }
+
+  .add-user-form-actions .btn {
+    width: 100%;
+  }
+
+  .add-user-info-card,
+  .add-user-stats-card {
+    margin-top: 1rem;
+  }
+}
